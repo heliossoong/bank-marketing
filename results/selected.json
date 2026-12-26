@@ -1,0 +1,116 @@
+{
+  "ranking": {
+    "components": [
+      {
+        "calibration": "raw",
+        "seeds": [
+          20261113,
+          20261116,
+          20261117
+        ],
+        "spec": {
+          "encoding": "legacy",
+          "enhanced": true,
+          "family": "catboost",
+          "id": "catboost-07",
+          "params": {
+            "bootstrap_type": "Bernoulli",
+            "depth": 5,
+            "iterations": 1400,
+            "l2_leaf_reg": 30.0,
+            "learning_rate": 0.08,
+            "random_strength": 0.5,
+            "rsm": 0.8,
+            "subsample": 1.0
+          }
+        }
+      },
+      {
+        "calibration": "raw",
+        "seeds": [
+          20261113
+        ],
+        "spec": {
+          "encoding": "lgb_native",
+          "enhanced": true,
+          "family": "lightgbm",
+          "id": "r2-lightgbm-54e562338550aed1",
+          "params": {
+            "cat_l2": 10.0,
+            "cat_smooth": 10.0,
+            "colsample_bytree": 0.8,
+            "learning_rate": 0.025,
+            "max_cat_threshold": 32,
+            "max_cat_to_onehot": 4,
+            "min_child_samples": 80,
+            "min_data_per_group": 100,
+            "n_estimators": 800,
+            "num_leaves": 7,
+            "reg_alpha": 2.0,
+            "reg_lambda": 5.0,
+            "subsample": 1.0,
+            "subsample_freq": 1
+          }
+        }
+      }
+    ],
+    "weights": [
+      0.75,
+      0.25
+    ],
+    "id": "blend-dc59ba98a091b9dd"
+  },
+  "targeting": {
+    "components": [
+      {
+        "calibration": "raw",
+        "seeds": [
+          20261113
+        ],
+        "spec": {
+          "encoding": "legacy",
+          "enhanced": true,
+          "family": "catboost",
+          "id": "catboost-07",
+          "params": {
+            "bootstrap_type": "Bernoulli",
+            "depth": 5,
+            "iterations": 1400,
+            "l2_leaf_reg": 30.0,
+            "learning_rate": 0.08,
+            "random_strength": 0.5,
+            "rsm": 0.8,
+            "subsample": 1.0
+          }
+        }
+      },
+      {
+        "calibration": "raw",
+        "seeds": [
+          20261113
+        ],
+        "spec": {
+          "encoding": "legacy",
+          "enhanced": false,
+          "family": "xgboost",
+          "id": "xgboost-18",
+          "params": {
+            "colsample_bytree": 1.0,
+            "learning_rate": 0.025,
+            "max_depth": 3,
+            "min_child_weight": 10.0,
+            "n_estimators": 1400,
+            "reg_alpha": 0.0,
+            "reg_lambda": 5.0,
+            "subsample": 1.0
+          }
+        }
+      }
+    ],
+    "weights": [
+      0.5,
+      0.5
+    ],
+    "id": "blend-112a4a55d42bdf80"
+  }
+}
