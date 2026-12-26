@@ -39,6 +39,10 @@ The extra calls paid off in three folds. Across all five, moving from a fixed 14
 
 Ranking rewards ordering across all positive–negative pairs. Targeting depends on who crosses the contact cutoff. Across 89 matched comparisons, the four extra features raised AUC in 50 cases. In 27 of those, estimated profit per 8,000 also rose on an equal-fold basis. Three of the 27 had no change in total unscaled profit. Unequal fold sizes gave them gains of about $0.003 to $0.011 per 8,000.
 
+![Scatter plot of changes in ROC AUC and estimated profit per 8,000 prospects across 89 matched comparisons. Blue diamonds mark gains on both metrics.](figures/features.png)
+
+*Changes in ROC AUC and estimated profit per 8,000 prospects from inner cross-validation.*
+
 The final ranking blend gave 75% weight to a three-seed CatBoost average and 25% to native-categorical LightGBM. Targeting retained an equal CatBoost and XGBoost blend with a 15% contact rate. For this final targeting model, 15% beat 14.5% by $317.01 per 8,000 during selection on all labeled data. That comparison uses different training splits and has no independent validation score.
 
 [Feature comparisons, nested selection and tests](methods.md) · [Selected parameters](results/selected.json)
