@@ -4,15 +4,14 @@ A bank has **$24,000 to call up to 1,200 of 8,000 prospects** about a term depos
 
 I engineered features from contact history, compared five model families and their ensembles, and evaluated 32 targeting rules using five-fold nested cross-validation. I selected models separately for ranking prospects by subscription likelihood and for maximizing expected profit.
 
-**A better ranking model left the call list unchanged.** Mean ROC AUC rose from 0.80276 to 0.80397. The best targeting alternative gained an estimated $152.40 per 8,000 prospects in inner validation, below the $240 required to switch models.
+**A better ranking model left the call list unchanged.** The expanded search (R2) improved mean ROC AUC over the baseline (V1), but the best targeting alternative gained an estimated $152.40 per 8,000 prospects in inner validation, below the $240 required to switch models. All 26,246 out-of-fold contact decisions stayed the same.
 
-| Metric | Baseline | Expanded search |
+| Search | Mean AUC | Net per 8,000 |
 | --- | ---: | ---: |
-| Mean ROC AUC | 0.80276 | **0.80397** |
-| Net profit per 8,000 | $20,074.71 | $20,074.71 |
-| Changed decisions | — | 0 / 26,246 |
+| V1 | 0.80276 | $20,074.71 |
+| R2 | 0.80397 | $20,074.71 |
 
-Profit is an estimate based on course data and campaign assumptions. The table averages AUC and profit across five outer folds and counts changed contact decisions across all out-of-fold observations.
+Both metrics are averages across five outer folds. Net profit is an estimate based on course data and campaign assumptions.
 
 The campaign counter includes the latest call, so a bank would need to rebuild it as of list selection before using this model. [Read the leakage audit](methods.md#what-was-known-before-the-call).
 
